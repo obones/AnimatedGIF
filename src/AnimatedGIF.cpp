@@ -68,7 +68,7 @@ int32_t iOldPos;
     return (int)_gif.sCommentLen;
 } /* getComment() */
 
-//  
+//
 // Allocate a block of memory to hold the entire canvas (as 8-bpp)
 //
 int AnimatedGIF::allocFrameBuf(GIF_ALLOC_CALLBACK *pfnAlloc)
@@ -307,7 +307,7 @@ long lTime = millis();
     // Return 1 for more frames or 0 if this was the last frame
     if (bSync)
     {
-#if !defined( __MACH__ ) && !defined( __LINUX__ ) 
+#if !defined( __MACH__ ) && !defined( __LINUX__ )
         lTime = millis() - lTime;
         if (lTime < _gif.iFrameDelay) // need to pause a bit
            delay(_gif.iFrameDelay - lTime);

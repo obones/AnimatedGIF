@@ -245,6 +245,7 @@ void AnimatedGIF::close()
 {
     if (_gif.pfnClose)
         (*_gif.pfnClose)(_gif.GIFFile.fHandle);
+    _gif.iError = GIF_FILE_NOT_OPEN;
 } /* close() */
 
 void AnimatedGIF::reset()
